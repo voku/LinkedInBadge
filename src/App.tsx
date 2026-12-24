@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect, useCallback } from "react";
-import { Upload, Download, ZoomIn, Move, Terminal, Share2, Github } from "lucide-react";
+import { Upload, Download, ZoomIn, Move, Terminal, Share2 } from "lucide-react";
+import { Github } from "./BrandIcons";
 
 // --- Konstanten & Presets ---
 const PROJECT_URL = "https://voku.github.io/LinkedInBadge/";
@@ -555,7 +556,6 @@ export default function App() {
                     className={`px-3 py-1.5 rounded-full text-sm font-medium transition-all ${
                       isActive ? "bg-slate-700 text-white ring-1" : "bg-slate-900/50 text-slate-400 hover:bg-slate-800"
                     }`}
-                    style={{ ringColor: isActive ? preset.color : "transparent" }}
                   >
                     <span className="mr-1.5 inline-block w-2 h-2 rounded-full" style={{ backgroundColor: preset.color }} />
                     {preset.label}
